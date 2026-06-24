@@ -1,0 +1,9 @@
+# Security
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Data files (Don't upload your raw PDFs to a public repo)
+*.pdf

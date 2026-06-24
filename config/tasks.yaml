@@ -1,0 +1,28 @@
+process_reports_task:
+  description: >
+    Process the provided inspection report and thermal report files located at:
+    Inspection Report: {inspection_report_path}
+    Thermal Report: {thermal_report_path}
+    Extract all relevant text, image descriptions, and structural data.
+  expected_output: >
+    A structured Markdown summary of all extracted text and image descriptions from both reports.
+  agent: document_processing_specialist
+
+analyze_correlate_task:
+  description: >
+    Analyze the extracted data from both the inspection and thermal reports. 
+    Identify correlations between visual observations and thermal anomalies.
+  expected_output: >
+    A detailed correlation analysis document mapping specific visual issues to their corresponding thermal readings.
+  agent: technical_auditor_correlator
+
+generate_report_task:
+  description: >
+    Synthesize the correlated findings into the final Main DDR. 
+    Required Report Structure:
+    - Property Issue Summary: A high-level overview.
+    - Detailed Correlated Findings.
+    - Actionable Recommendations.
+  expected_output: >
+    A final, comprehensive, and client-ready Detailed Diagnostic Report (DDR) formatted in clear Markdown.
+  agent: senior_diagnostic_reporting_expert
